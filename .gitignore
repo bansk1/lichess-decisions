@@ -167,6 +167,8 @@ conda-meta/
 .spyderproject
 .spyproject
 
+.claude/settings.local.json
+
 # Rope project settings
 .ropeproject
 
