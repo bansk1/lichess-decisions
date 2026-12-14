@@ -1,0 +1,47 @@
+[Event "Rated Blitz game"]
+[Site "https://lichess.org/testgam1"]
+[Date "2026.11.01"]
+[White "alice"]
+[Black "bob"]
+[Result "0-1"]
+[UTCDate "2026.11.01"]
+[UTCTime "00:00:05"]
+[WhiteElo "1500"]
+[BlackElo "1520"]
+[WhiteRatingDiff "-6"]
+[BlackRatingDiff "+6"]
+[ECO "C20"]
+[Opening "King's Pawn Game"]
+[TimeControl "180+2"]
+[Termination "Normal"]
+
+1. e4 { [%eval 0.2] [%clk 0:03:00] } 1... e5 { [%eval 0.25] [%clk 0:03:00] } 2. Qh5 { [%eval 0.0] [%clk 0:02:57] } 2... Nc6 { [%eval 0.1] [%clk 0:02:55] } 3. Bc4 { [%eval -0.2] [%clk 0:02:50] } 3... g6?? { [%eval 5.5] [%clk 0:02:20] } 4. Qf3?? { [%eval -0.3] [%clk 0:02:48] } 4... Nf6 { [%eval -0.25] [%clk 0:02:15] } 5. Qb3 { [%eval #-2] [%clk 0:00:05] } 5... Qe7 { [%clk 0:02:10] } 0-1
+
+[Event "Rated Bullet game"]
+[Site "https://lichess.org/testgam2"]
+[White "carol"]
+[Black "dave"]
+[Result "1-0"]
+[UTCDate "2026.11.01"]
+[UTCTime "00:00:09"]
+[WhiteElo "1800"]
+[BlackElo "1790"]
+[TimeControl "60+0"]
+[Termination "Time forfeit"]
+
+1. d4 { [%clk 0:01:00] } 1... d5 { [%clk 0:01:00] } 2. c4 { [%clk 0:00:59] } 1-0
+
+[Event "Rated Rapid game"]
+[Site "https://lichess.org/testgam3"]
+[White "erin"]
+[Black "alice"]
+[Result "1/2-1/2"]
+[UTCDate "2026.11.01"]
+[UTCTime "00:05:00"]
+[WhiteElo "?"]
+[BlackElo "1494"]
+[TimeControl "600+0"]
+[Termination "Normal"]
+
+1. c4 { [%clk 0:10:00] } 1... c5 { [%clk 0:10:00] } 2. Nc3 { [%clk 0:09:50] } 1/2-1/2
+
